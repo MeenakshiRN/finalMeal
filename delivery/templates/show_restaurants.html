@@ -30,14 +30,13 @@
                 <td>
                     <a href="{% url 'open_update_restaurant' restaurant.id %}">Upadate Restaurant</a>
                     <br>
-                    <form method="POST" action="{% url 'delete_restaurant' restaurant.id %}" style="display:inline;">
+                    <form method="POST" action="{% url 'delete_restaurant' restaurant.id %}">
                     {% csrf_token %}
                         <button type="submit">Delete Restaurant</button>
                     </form>
-                    <a href="#">delete Restaurant</a>
                     <!-- <a href="{% url 'delete_restaurant' restaurant.id %}">delete Restaurant</a> -->
                     <br>
-                    <a href="#">Upadate Menu</a>
+                    <a href="{% url 'open_update_menu' restaurant.id %}">Upadate Menu</a>
                     <br>
                 </td>
             </tr>
